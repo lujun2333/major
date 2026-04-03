@@ -1,0 +1,15 @@
+{
+  "name": "major",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev:frontend": "npm --workspace frontend run dev",
+    "dev:backend": "npm --workspace backend run dev",
+    "build": "npm --workspace shared run build && npm --workspace backend run build && npm --workspace frontend run build"
+  }
+}
