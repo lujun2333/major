@@ -51,15 +51,187 @@ a {
   font-size: 34px;
 }
 
+.subtitle {
+  margin: 10px 0 0;
+  color: #475569;
+}
+
 .nav {
   display: flex;
   gap: 16px;
   font-weight: 600;
 }
 
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
 .content {
   display: grid;
   gap: 20px;
+}
+
+.login-hero {
+  min-height: calc(100vh - 180px);
+  display: grid;
+  place-items: center;
+}
+
+.login-card {
+  width: min(980px, 100%);
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  padding: 28px;
+  border-radius: 28px;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.12), rgba(250, 204, 21, 0.18)),
+    rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(19, 34, 56, 0.08);
+  box-shadow: 0 24px 60px rgba(19, 34, 56, 0.12);
+}
+
+.login-copy,
+.login-form {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 22px;
+  padding: 24px;
+}
+
+.login-copy {
+  position: relative;
+  overflow: hidden;
+}
+
+.login-copy::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  bottom: -70px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(15, 118, 110, 0.18), transparent 70%);
+}
+
+.login-copy h2 {
+  margin: 0 0 12px;
+  font-size: 38px;
+  line-height: 1.1;
+}
+
+.login-description {
+  color: #334155;
+  line-height: 1.7;
+}
+
+.feature-list {
+  margin: 20px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 12px;
+  color: #0f172a;
+}
+
+.login-badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px 0 0;
+}
+
+.badge {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(19, 34, 56, 0.08);
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.login-showcase {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.showcase-card {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(19, 34, 56, 0.08);
+}
+
+.showcase-card strong {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.showcase-card span {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.login-helper {
+  margin: 16px 0 0;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.login-footnote {
+  display: grid;
+  gap: 6px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(19, 34, 56, 0.08);
+  color: #64748b;
+  font-size: 14px;
+}
+
+.profile-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  padding: 14px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(255, 255, 255, 0.92));
+  border: 1px solid rgba(19, 34, 56, 0.08);
+}
+
+.avatar-preview {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0f766e, #d97706);
+  color: white;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 0.04em;
+}
+
+.preview-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.preview-copy strong {
+  font-size: 18px;
+}
+
+.preview-copy span {
+  color: #64748b;
+  font-size: 14px;
 }
 
 .panel {
@@ -89,6 +261,141 @@ a {
   border: 1px dashed #94a3b8;
 }
 
+.game-table {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.table-seat {
+  padding: 18px;
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.08), rgba(255, 255, 255, 0.95));
+  border: 1px solid rgba(19, 34, 56, 0.1);
+}
+
+.table-seat p,
+.table-seat small {
+  display: block;
+  margin: 8px 0 0;
+}
+
+.table-seat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.table-seat-header span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(19, 34, 56, 0.08);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hand-panel {
+  margin-top: 20px;
+}
+
+.testlab-header,
+.testlab-seat-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 16px;
+}
+
+.testlab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.testlab-seat-head span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.testlab-block {
+  margin-top: 18px;
+}
+
+.hand-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.tile-button {
+  min-width: 56px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #fffdf7 0%, #f8fafc 100%);
+  color: #132238;
+  border: 1px solid rgba(19, 34, 56, 0.12);
+  box-shadow: 0 8px 16px rgba(19, 34, 56, 0.08);
+  font-weight: 700;
+}
+
+.tile-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.meta {
+  display: grid;
+  gap: 8px;
+  color: #475569;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.suggestion-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0 18px;
+}
+
+.preset-button {
+  background: #f8fafc;
+  color: #132238;
+  border: 1px solid rgba(19, 34, 56, 0.1);
+  padding: 10px 14px;
+}
+
+.session-chip {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(19, 34, 56, 0.1);
+  font-weight: 600;
+}
+
+.status-text {
+  margin-top: 16px;
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.error-text {
+  margin-top: 16px;
+  color: #b91c1c;
+  font-weight: 600;
+}
+
 .button-row {
   display: flex;
   gap: 12px;
@@ -109,9 +416,49 @@ button {
   color: white;
 }
 
+.locale-button {
+  background: #132238;
+}
+
+.ghost-button {
+  background: white;
+  color: #132238;
+  border: 1px solid rgba(19, 34, 56, 0.12);
+}
+
 input {
   width: 100%;
   border-radius: 12px;
   border: 1px solid #cbd5e1;
   padding: 12px 14px;
+  background: rgba(255, 255, 255, 0.94);
+}
+
+@media (max-width: 720px) {
+  .login-card {
+    grid-template-columns: 1fr;
+  }
+
+  .login-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .game-table {
+    grid-template-columns: 1fr;
+  }
+
+  .testlab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testlab-header,
+  .testlab-seat-head {
+    flex-direction: column;
+  }
+
+  .topbar,
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }

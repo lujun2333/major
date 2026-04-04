@@ -1,31 +1,32 @@
 import Fastify from "fastify";
 import cors from "@fastify/cors";
-import { createServer } from "node:http";
 import { Server } from "socket.io";
-import { registerHealthRoutes } from "./routes/health.js";
+import { RoomService } from "./lib/room-service.js";
+import { registerApiRoutes } from "./routes/api.js";
 import { registerRoomSocket } from "./socket/room.js";
 
 const app = Fastify({ logger: true });
+const roomService = new RoomService();
 
 await app.register(cors, {
   origin: true
 });
 
-registerHealthRoutes(app);
+registerApiRoutes(app, roomService);
 
-const httpServer = createServer(app.server);
-const io = new Server(httpServer, {
+const io = new Server(app.server, {
   cors: {
     origin: true
   }
 });
 
-registerRoomSocket(io);
+registerRoomSocket(io, roomService);
 
 const port = Number(process.env.PORT ?? 3000);
 
 await app.ready();
 
-httpServer.listen(port, () => {
-  app.log.info(`HTTP and Socket server listening on ${port}`);
+await app.listen({
+  port,
+  host: "0.0.0.0"
 });
